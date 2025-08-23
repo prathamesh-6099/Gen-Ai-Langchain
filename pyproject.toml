@@ -25,4 +25,6 @@ dependencies = [
     "langchain-google-genai>=2.1.9",
     "chromadb>=1.0.20",
     "faiss-cpu",
+    "arxiv>=2.2.0",
+    "wikipedia>=1.4.0",
 ]
