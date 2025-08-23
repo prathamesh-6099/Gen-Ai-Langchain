@@ -24,4 +24,5 @@ dependencies = [
     "pypdf>=6.0.0",
     "langchain-google-genai>=2.1.9",
     "chromadb>=1.0.20",
+    "faiss-cpu",
 ]
